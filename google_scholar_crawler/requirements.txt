@@ -1,2 +1,0 @@
-jsonpickle
-scholarly>=1.7
